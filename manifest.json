@@ -1,0 +1,14 @@
+{
+  "filename": "mtg.db.gz",
+  "size_bytes": 19324140,
+  "sha256": "8b4718389777084b468d4bc84b50d0dfae3b2b92a88ef1d21e835c41f3647538",
+  "card_count": 39412,
+  "ruling_count": 80941,
+  "scryfall_oracle_updated_at": "2026-12-11T10:02:00.264+00:00",
+  "scryfall_rulings_updated_at": "2026-12-11T10:00:32.819+00:00",
+  "built_at": "2026-12-11T20:36:40Z",
+  "schema_version": 1,
+  "rules_sha256": "d7cdcc11f2b7ab88b1164791dd0cafb6bf0c4e1f0863e0ee6abca2d3a7fb7674",
+  "rules_effective_date": "2026-11-06",
+  "rules_size_bytes": 976151
+}
